@@ -1,0 +1,985 @@
+{
+    "title": "Awesome Ethnography",
+    "topic": "ethnography",
+    "topic_slug": "ethnography",
+    "author": "O957",
+    "definition": "(from Wikipedia, see citation at the bottom) **Ethnography** is a branch of [anthropology](https://en.wikipedia.org/wiki/Anthropology \"Anthropology\") and the systematic study of individual [cultures](https://en.wikipedia.org/wiki/Culture \"Culture\"), exploring cultural phenomena from the point of view of the subject of the study. It is also a type of [social research](https://en.wikipedia.org/wiki/Social_research \"Social research\") that involves examining the behavior of participants in a given social situation and understanding the group members' own interpretation of such behavior. Its characteristic method is extended [fieldwork](https://en.wikipedia.org/wiki/Fieldwork \"Fieldwork\") built on [participant observation](https://en.wikipedia.org/wiki/Participant_observation \"Participant observation\"), interviewing, and the writing of fieldnotes, which are then worked up into the [thick description](https://en.wikipedia.org/wiki/Thick_description \"Thick description\") that distinguishes ethnographic writing from other [qualitative research](https://en.wikipedia.org/wiki/Qualitative_research \"Qualitative research\"). Ethnographies are at once the method and the genre of [cultural anthropology](https://en.wikipedia.org/wiki/Cultural_anthropology \"Cultural anthropology\"), and the same methods are used across sociology, education, health research, and industry. The resulting corpus is also a comparative resource: coded and indexed ethnographic records support cross-cultural hypothesis testing, which in turn raises questions of [emic and etic](https://en.wikipedia.org/wiki/Emic_and_etic \"Emic and etic\") description, sampling, and the ethics of archiving fieldwork. CITATION: Wikipedia contributors. \"Ethnography.\" Wikipedia. Accessed November 25, 2026. <https://en.wikipedia.org/wiki/Ethnography>.",
+    "curation": "This list follows specific scoping guidelines. **Databases & Data Repositories** lists indexed ethnographic text corpora, coded cross-cultural databases, qualitative data archives, and the ethnographic and language archives that hold primary field materials. **Software & Tools** lists qualitative coding packages, transcription and annotation tools, and the interchange standards between them. **Methods & Fieldwork Guides** lists the standard handbooks and methodological statements for participant observation, interviewing, comparative coding, and digital fieldwork. **Visual & Multimodal Ethnography** lists ethnographic film archives, distributors, festivals, and production labs. **Journals & Publications** lists the main venues for ethnographic writing and the publishers issuing ethnography open access. **Research Organizations & Institutes** lists the professional associations, umbrella bodies, funders, and research institutes of the field. **Applied & Industry Ethnography** lists the conferences and communities of practice for ethnography outside the academy. **Ethics & Research Governance** lists disciplinary ethics statements and data-governance frameworks that bear on fieldwork and archiving. **Educational Resources** lists open textbooks, encyclopedias, training resources, and the collaborative blogs where the field argues with itself. Quantitative comparative history built on these records is covered by [awesome-cliodynamics](https://github.com/O957/awesome-cliodynamics).",
+    "sections": [
+        {
+            "name": "Databases & Data Repositories",
+            "subsections": [
+                {
+                    "name": "Ethnographic Text Databases",
+                    "items": [
+                        {
+                            "name": "eHRAF World Cultures",
+                            "url": "https://ehrafworldcultures.yale.edu",
+                            "desc": "Full-text ethnography on over 400 cultures, paragraph-indexed by subject so passages on a topic can be retrieved across societies.",
+                            "tags": [],
+                            "footnote": "Indexing uses the [Outline of Cultural Materials](https://hraf.yale.edu/resources/reference/outline-of-cultural-materials/) subject codes, which is what distinguishes eHRAF from a full-text search engine; access is by institutional subscription, though [HRAF](https://hraf.yale.edu) publishes concordances to the Ethnographic Atlas and SCCS samples for free."
+                        },
+                        {
+                            "name": "eHRAF Archaeology",
+                            "url": "https://ehrafarchaeology.yale.edu",
+                            "desc": "Companion database of subject-indexed archaeological traditions, built on the same retrieval model as eHRAF World Cultures.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Explaining Human Culture",
+                            "url": "https://hraf.yale.edu/ehc/",
+                            "desc": "Open database summarizing the findings of over 1,000 cross-cultural studies, organized by topic with the supporting literature.",
+                            "tags": [],
+                            "footnote": "The most useful free entry point into the comparative literature: each topical summary states what has been tested, with what measures, and how consistently it replicated."
+                        },
+                        {
+                            "name": "HRAF Online Databases",
+                            "url": "https://hraf.yale.edu/online-databases/",
+                            "desc": "Catalog of the HRAF collections with documentation on culture coverage, sampling frames, and the document-level metadata.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Coded Cross-Cultural Databases",
+                    "items": [
+                        {
+                            "name": "D-PLACE",
+                            "url": "https://d-place.org",
+                            "desc": "Database of Places, Language, Culture and Environment, linking coded cultural variables to a focal time and place, a language, and the ethnographic source behind the code.",
+                            "tags": [],
+                            "footnote": "Introduced in [Kirby et al. 2016 (PLOS ONE)](https://doi.org/10.1371/journal.pone.0158391). D-PLACE holds the codes and their bibliographic provenance but not the source texts, so it pairs naturally with eHRAF, which supplies the passages the codes were read from."
+                        },
+                        {
+                            "name": "Ethnographic Atlas",
+                            "url": "https://d-place.org/contributions/EA",
+                            "desc": "Murdock's ethnicity-level codes for 1,291 largely pre-industrial societies covering subsistence, kinship, and political organization.",
+                            "tags": [],
+                            "footnote": "The most heavily reused cross-cultural dataset in economics and comparative anthropology, and the reason many published results inherit the Atlas's own coverage biases toward Africa and western North America."
+                        },
+                        {
+                            "name": "Standard Cross-Cultural Sample",
+                            "url": "https://d-place.org/contributions/SCCS",
+                            "desc": "Murdock and White's 186-society sample, drawn from the Ethnographic Atlas to be geographically dispersed and intensively coded.",
+                            "tags": [],
+                            "footnote": "The sample exists to mitigate [Galton's problem](https://en.wikipedia.org/wiki/Galton%27s_problem): societies can share a trait through diffusion or common descent rather than functional association, so dispersed sampling is a precondition for treating cases as independent."
+                        },
+                        {
+                            "name": "Binford Hunter-Gatherer Dataset",
+                            "url": "https://d-place.org/contributions/Binford",
+                            "desc": "Lewis Binford's environmental and subsistence codes for 339 hunter-gatherer groups.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Pulotu",
+                            "url": "https://pulotu.com",
+                            "desc": "Cross-cultural database of supernatural beliefs and practices for 116 Austronesian cultures, coded for traditional, post-contact, and contemporary states.",
+                            "tags": [],
+                            "footnote": "Described in [Watts et al. 2015 (PLOS ONE)](https://doi.org/10.1371/journal.pone.0136783); built to be analyzed against the Austronesian language phylogeny rather than as a flat sample."
+                        },
+                        {
+                            "name": "Database of Religious History",
+                            "url": "https://religiondatabase.org",
+                            "desc": "Expert-coded encyclopedic database of historical religious groups, places, and texts, with multiple coders per entry.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Seshat: Global History Databank",
+                            "url": "https://seshatdatabank.info",
+                            "desc": "Coded data on social complexity, governance, and ideology for polities across 30 world regions from the Neolithic onward.",
+                            "tags": [],
+                            "footnote": "Seshat codes polities within natural geographic areas rather than cultures, so its units are not interchangeable with Ethnographic Atlas societies; see [awesome-cliodynamics](https://github.com/O957/awesome-cliodynamics) for the analytical literature built on it."
+                        },
+                        {
+                            "name": "Seshat on GitHub",
+                            "url": "https://github.com/seshat-db",
+                            "desc": "Open data exports, codebooks, and analysis code for the Seshat databank.",
+                            "tags": []
+                        },
+                        {
+                            "name": "D-PLACE data repository",
+                            "url": "https://github.com/D-PLACE/dplace-data",
+                            "desc": "Versioned CLDF releases of every D-PLACE dataset, suitable for scripted reanalysis.",
+                            "tags": []
+                        },
+                        {
+                            "name": "The Natural History of Song",
+                            "url": "https://www.naturalhistoryofsong.org",
+                            "desc": "Discography and ethnography corpus coding song behavior across societies, assembled from HRAF materials and field recordings.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Linguistic & Cultural Reference Catalogs",
+                    "items": [
+                        {
+                            "name": "Glottolog",
+                            "url": "https://glottolog.org",
+                            "desc": "Reference catalog of the world's languages, families, and dialects, providing the stable identifiers that link cross-cultural datasets to each other.",
+                            "tags": [],
+                            "footnote": "Glottocodes are the practical join key between D-PLACE, Grambank, WALS, and most phylogenetic comparative work; ISO 639-3 codes are too coarse and too unstable for the purpose."
+                        },
+                        {
+                            "name": "Grambank",
+                            "url": "https://grambank.clld.org",
+                            "desc": "Database of 195 comparable grammatical features across more than 2,400 languages.",
+                            "tags": []
+                        },
+                        {
+                            "name": "WALS",
+                            "url": "https://wals.info",
+                            "desc": "World Atlas of Language Structures, mapping structural properties of languages from descriptive sources.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Glottolog on GitHub",
+                            "url": "https://github.com/glottolog/glottolog",
+                            "desc": "The catalog's source data and release history, citable per version.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Qualitative Data Archives",
+                    "items": [
+                        {
+                            "name": "Qualitative Data Repository",
+                            "url": "https://qdr.syr.edu",
+                            "desc": "Curated archive at Syracuse University built specifically for interview transcripts, fieldnotes, and other unstructured qualitative data.",
+                            "tags": [],
+                            "footnote": "QDR curates rather than merely stores: deposits are reviewed for documentation, de-identification, and access tiering, which is what makes restricted ethnographic material depositable at all."
+                        },
+                        {
+                            "name": "UK Data Service",
+                            "url": "https://ukdataservice.ac.uk",
+                            "desc": "The UK's largest social science archive, and successor to Qualidata, the first national-scale qualitative data preservation programme.",
+                            "tags": []
+                        },
+                        {
+                            "name": "QualiBank",
+                            "url": "https://discover.ukdataservice.ac.uk/qualibank",
+                            "desc": "Search interface that queries the text of archived interviews, essays, and reports rather than only their catalog records.",
+                            "tags": [],
+                            "footnote": "Because it searches the data itself, colloquial phrasing and local terminology that never reach a collection-level description become findable; extracts carry paragraph-level persistent identifiers for citation."
+                        },
+                        {
+                            "name": "ICPSR",
+                            "url": "https://www.icpsr.umich.edu",
+                            "desc": "University of Michigan social science archive, holding qualitative collections alongside its much larger quantitative holdings.",
+                            "tags": []
+                        },
+                        {
+                            "name": "CESSDA Data Catalogue",
+                            "url": "https://datacatalogue.cessda.eu",
+                            "desc": "Federated catalog across European national social science archives, the practical way to find qualitative collections outside one's own country.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Irish Qualitative Data Archive",
+                            "url": "https://www.maynoothuniversity.ie/iqda",
+                            "desc": "National access point for qualitative social science data generated in or about Ireland.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Databrary",
+                            "url": "https://databrary.org",
+                            "desc": "Restricted-access library for research video, with a consent and authorization model designed for identifiable recordings.",
+                            "tags": [],
+                            "footnote": "Worth studying for its governance design even if the deposit is elsewhere: access is granted to authorized investigators under institutional agreement rather than by open download, which is the usual sticking point for video fieldwork."
+                        },
+                        {
+                            "name": "TalkBank",
+                            "url": "https://talkbank.org",
+                            "desc": "Corpora of transcribed and time-aligned audio and video of naturally occurring interaction, across many languages and populations.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Ethnographic & Language Archives",
+                    "items": [
+                        {
+                            "name": "National Anthropological Archives",
+                            "url": "https://naturalhistory.si.edu/research/anthropology/anthropology-and-film-archives",
+                            "desc": "Smithsonian repository of fieldnotes, manuscripts, and photographs documenting over 150 years of anthropological fieldwork, with the Human Studies Film Archives alongside it.",
+                            "tags": [],
+                            "footnote": "Successor to the archives of the Bureau of American Ethnology (1879), which makes it the principal holding for early North American ethnography, including materials collected under conditions no present ethics framework would permit."
+                        },
+                        {
+                            "name": "Smithsonian Online Virtual Archives",
+                            "url": "https://sova.si.edu",
+                            "desc": "Finding aids and collection-level description for the NAA and other Smithsonian archives.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Endangered Languages Archive",
+                            "url": "https://www.elararchive.org",
+                            "desc": "Multimedia collections from roughly 300 language documentation projects, with access conditions set by depositors and speaker communities.",
+                            "tags": []
+                        },
+                        {
+                            "name": "PARADISEC",
+                            "url": "https://www.paradisec.org.au",
+                            "desc": "Pacific and Regional Archive for Digital Sources in Endangered Cultures, digitizing and preserving field recordings from the Asia-Pacific and beyond.",
+                            "tags": []
+                        },
+                        {
+                            "name": "AILLA",
+                            "url": "https://ailla.utexas.org",
+                            "desc": "Archive of the Indigenous Languages of Latin America, holding field notes, texts, and recordings with per-item access restrictions.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Alaska Native Language Archive",
+                            "url": "https://www.uaf.edu/anla/",
+                            "desc": "Documentation of Alaska Native and circumpolar languages, including unpublished field materials.",
+                            "tags": []
+                        },
+                        {
+                            "name": "DELAMAN",
+                            "url": "https://www.delaman.org",
+                            "desc": "Network of language and culture documentation archives; the quickest way to find which archive holds, or should receive, a given corpus.",
+                            "tags": []
+                        },
+                        {
+                            "name": "American Folklife Center",
+                            "url": "https://www.loc.gov/folklife/",
+                            "desc": "Library of Congress center holding ethnographic field collections of vernacular culture, music, and oral history.",
+                            "tags": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Software & Tools",
+            "subsections": [
+                {
+                    "name": "Open-Source Qualitative Coding",
+                    "items": [
+                        {
+                            "name": "Taguette",
+                            "url": "https://www.taguette.org",
+                            "desc": "Free highlight-and-tag coding tool for documents, usable hosted or self-hosted, with plain exports of codebook and highlights.",
+                            "tags": [],
+                            "footnote": "The pragmatic argument for an open tool is not price but exit: coded work exports in non-proprietary formats and does not become unreadable when a subscription lapses."
+                        },
+                        {
+                            "name": "Taguette source",
+                            "url": "https://github.com/remram44/taguette",
+                            "desc": "BSD-3-licensed source for Taguette, including the server deployment path.",
+                            "tags": []
+                        },
+                        {
+                            "name": "QualCoder",
+                            "url": "https://github.com/ccbogel/QualCoder",
+                            "desc": "LGPL-3.0 desktop coding application in Python handling text, images, audio, and video, with memos and basic coder-agreement statistics.",
+                            "tags": [],
+                            "footnote": "The only free option here that codes multimedia; it is a local desktop application with no hosted service, which also means no data leaves the machine."
+                        }
+                    ]
+                },
+                {
+                    "name": "Commercial CAQDAS",
+                    "items": [
+                        {
+                            "name": "NVivo",
+                            "url": "https://lumivero.com/products/nvivo/",
+                            "desc": "Long-established qualitative analysis package, strongest when qualitative coding is combined with survey or other structured data.",
+                            "tags": []
+                        },
+                        {
+                            "name": "ATLAS.ti",
+                            "url": "https://atlasti.com",
+                            "desc": "Coding and analysis package whose network editor suits mapping relationships between concepts, as in grounded theory work.",
+                            "tags": [],
+                            "footnote": "Reports Krippendorff's alpha for intercoder agreement, where NVivo, Dedoose, and QualCoder report Cohen's kappa and MAXQDA reports Brennan and Prediger's kappa; the choice is not neutral when agreement figures are published."
+                        },
+                        {
+                            "name": "MAXQDA",
+                            "url": "https://www.maxqda.com",
+                            "desc": "Mixed-methods package combining qualitative coding with quantitative analysis and visualization in one project.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Dedoose",
+                            "url": "https://www.dedoose.com",
+                            "desc": "Browser-based collaborative coding with intercoder reliability tooling, billed per active month.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Quirkos",
+                            "url": "https://www.quirkos.com",
+                            "desc": "Deliberately simple visual coding tool aimed at teaching and small projects.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Transana",
+                            "url": "https://www.transana.com",
+                            "desc": "Analysis environment built around transcription and coding of video and audio in a single analytical frame.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Transcription & Annotation",
+                    "items": [
+                        {
+                            "name": "ELAN",
+                            "url": "https://archive.mpi.nl/tla/elan",
+                            "desc": "GPL-3.0 multi-tier annotation tool for audio and video from the Max Planck Institute for Psycholinguistics, storing annotations as time-aligned XML.",
+                            "tags": [],
+                            "footnote": "The field standard for time-aligned multimodal transcription; it exports to Praat TextGrid, FLEx, CHAT, and tab-delimited text, which makes it the usual hub of a fieldwork toolchain rather than a terminus."
+                        },
+                        {
+                            "name": "Praat",
+                            "url": "https://www.fon.hum.uva.nl/praat/",
+                            "desc": "Phonetic analysis program with spectrograms, pitch and formant tracking, multi-tier annotation, and a scripting language.",
+                            "tags": []
+                        },
+                        {
+                            "name": "FieldWorks Language Explorer",
+                            "url": "https://software.sil.org/fieldworks/",
+                            "desc": "SIL application for lexicon management, interlinear glossing, and morphological parsing of field texts.",
+                            "tags": []
+                        },
+                        {
+                            "name": "EXMARaLDA",
+                            "url": "https://exmaralda.org/en/",
+                            "desc": "Open system for creating, managing, and querying transcribed spoken-language corpora.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Whisper",
+                            "url": "https://github.com/openai/whisper",
+                            "desc": "Open-weight multilingual speech recognition model, widely used for first-pass transcription before human correction.",
+                            "tags": [],
+                            "footnote": "Accuracy degrades sharply on code-switching, overlapping speech, and under-resourced languages, which is most ethnographic audio; treat output as a draft to be corrected against the recording, and consider whether uploading field audio to a hosted service is consistent with the consent obtained."
+                        },
+                        {
+                            "name": "oTranscribe",
+                            "url": "https://otranscribe.com",
+                            "desc": "Free browser transcription workspace with keyboard playback control and no upload of the audio.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Data Standards & Interchange",
+                    "items": [
+                        {
+                            "name": "REFI-QDA",
+                            "url": "https://www.qdasoftware.org",
+                            "desc": "Open exchange standard letting coded projects and codebooks move between NVivo, ATLAS.ti, MAXQDA, Dedoose, and QualCoder.",
+                            "tags": [],
+                            "footnote": "The standard that makes a CAQDAS choice reversible; check which version a package implements, since codebook-only and full-project exchange are different levels of support."
+                        },
+                        {
+                            "name": "Cross-Linguistic Data Formats",
+                            "url": "https://cldf.clld.org",
+                            "desc": "Specification for publishing comparative linguistic and cultural datasets as documented, machine-readable tables.",
+                            "tags": []
+                        },
+                        {
+                            "name": "CLDF tooling",
+                            "url": "https://github.com/cldf/cldf",
+                            "desc": "Reference implementation and validators for the CLDF specification.",
+                            "tags": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Methods & Fieldwork Guides",
+            "subsections": [
+                {
+                    "name": "Participant Observation & Fieldnotes",
+                    "items": [
+                        {
+                            "name": "Writing Ethnographic Fieldnotes",
+                            "url": "https://press.uchicago.edu/ucp/books/book/chicago/W/bo12182616.html",
+                            "desc": "Emerson, Fretz, and Shaw on producing fieldnotes and working them into finished text; the standard treatment of the craft.",
+                            "tags": [],
+                            "footnote": "Its working distinction between in-the-moment jottings, written-up descriptive notes, and analytic memos is what makes the process teachable rather than merely intuitive; later chapters carry it through to open coding and initial memos."
+                        },
+                        {
+                            "name": "Research Methods in Anthropology",
+                            "url": "https://rowman.com/ISBN/9781442268869/Research-Methods-in-Anthropology-Qualitative-and-Quantitative-Approaches-Sixth-Edition",
+                            "desc": "Bernard's survey of qualitative and quantitative field methods, from sampling and interviewing to text and network analysis.",
+                            "tags": [],
+                            "footnote": "The default graduate methods text, and the reason the qualitative-quantitative split is treated as a question of design rather than of allegiance. Earlier editions are normally acceptable for coursework."
+                        },
+                        {
+                            "name": "Spradley's fieldwork handbooks",
+                            "url": "https://www.waveland.com/browse.php?a=94",
+                            "desc": "Waveland's reissues of James Spradley's Participant Observation (1980) and The Ethnographic Interview (1979), still the clearest step-by-step treatments of both techniques.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Fieldnotes: The Makings of Anthropology",
+                            "url": "https://www.degruyterbrill.com/document/doi/10.7591/9781501711954/html",
+                            "desc": "Sanjek's edited volume on what fieldnotes actually are, including readings of the notes of Boas, Malinowski, and Mead.",
+                            "tags": [],
+                            "footnote": "The reflexive counterpart to a how-to manual: it is where the question of whether fieldnotes are private working documents or archivable data gets argued out, which is exactly the question deposit now forces."
+                        }
+                    ]
+                },
+                {
+                    "name": "Comparative & Cross-Cultural Methods",
+                    "items": [
+                        {
+                            "name": "Introducing Cross-Cultural Research",
+                            "url": "https://hraf.yale.edu/ccc",
+                            "desc": "Carol Ember's free eight-chapter course on comparative research design, from hypothesis to measure to sampling to analysis.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Cross-cultural research overview",
+                            "url": "https://hraf.yale.edu/resources/researchers/cross-cultural-research-overview/",
+                            "desc": "HRAF's orientation to comparative method, sampling frames, and the concordances between eHRAF and the standard samples.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Building Quantitative Cross-Cultural Databases From Ethnographic Records",
+                            "url": "https://doi.org/10.1177/10693971211065720",
+                            "desc": "Watts and colleagues trace the pipeline from fieldwork to coded variable, and recommend coding source meta-data so that source bias can be adjusted for.",
+                            "tags": [],
+                            "footnote": "Read alongside any analysis that treats coded cultural variables as measurements: the sources were written for other purposes, by observers with uneven access, at a single time focus."
+                        },
+                        {
+                            "name": "Coding culture: challenges and recommendations",
+                            "url": "https://doi.org/10.1017/ehs.2020.30",
+                            "desc": "Slingerland and colleagues on units of analysis, sampling, expert buy-in, coder reliability, and database interoperability across the major coded cultural databases.",
+                            "footnote": "Open access, and also mirrored at [PMC10427479](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427479/). Read with the Watts et al. paper above: the two disagree less about the problems than about how much of the solution belongs in the coding scheme versus the analysis.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Digital & Multimodal Ethnography",
+                    "items": [
+                        {
+                            "name": "Digital Ethnography: Principles and Practice",
+                            "url": "https://uk.sagepub.com/en-gb/eur/digital-ethnography/book243111",
+                            "desc": "Pink and colleagues on doing ethnography where digital media are part of everyday life, organized around experience, practice, things, and relationships.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Netnography",
+                            "url": "https://uk.sagepub.com/en-gb/eur/netnography/book260905",
+                            "desc": "Kozinets's procedural guide to ethnography of online communities and social media data.",
+                            "tags": [],
+                            "footnote": "Ethics is the sharpest departure from face-to-face fieldwork: publicly posted material is not thereby consented material, and the guide's treatment of entr\u00e9e, consent, and representation is the part worth reading first."
+                        },
+                        {
+                            "name": "Association for Netnographic Research",
+                            "url": "https://netnographicresearch.org",
+                            "desc": "Community site collecting netnographic methods materials, teaching resources, and worked examples.",
+                            "tags": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Visual & Multimodal Ethnography",
+            "items": [
+                {
+                    "name": "RAI Film",
+                    "url": "https://raifilm.org.uk",
+                    "desc": "The Royal Anthropological Institute's film section, running one of the world's largest ethnographic film libraries alongside distribution and archiving.",
+                    "tags": [],
+                    "footnote": "The catalogue spans the early 1920s to the present, including the Disappearing World and Strangers Abroad television series; a free Film of the Month is released with a commissioned contextual essay."
+                },
+                {
+                    "name": "RAI Film Festival",
+                    "url": "https://raifilm.org.uk/festivals/",
+                    "desc": "Biennial festival of ethnographic film with workshops and masterclasses, running since 1985.",
+                    "tags": []
+                },
+                {
+                    "name": "Documentary Educational Resources",
+                    "url": "https://www.der.org",
+                    "desc": "Nonprofit distributor of close to 900 ethnographic and anthropological films, including titles on the UNESCO Memory of the World Register.",
+                    "tags": []
+                },
+                {
+                    "name": "Cinepedia Ethnographica",
+                    "url": "https://www.der.org/activities/cinepedia-ethnographica/",
+                    "desc": "DER's union catalog project indexing ethnographic films held by archives, departments, and individual filmmakers.",
+                    "tags": []
+                },
+                {
+                    "name": "Sensory Ethnography Lab",
+                    "url": "https://sel.fas.harvard.edu/",
+                    "desc": "Harvard lab producing nonfiction film and sound work that treats ethnography as an aesthetic practice rather than an illustration of text.",
+                    "tags": []
+                },
+                {
+                    "name": "Discover Anthropology film resources",
+                    "url": "https://discoveranthropology.org.uk/resources/rai-film-catalogue/",
+                    "desc": "RAI's catalog and teaching packs built around ethnographic films, aimed at classroom use.",
+                    "tags": []
+                }
+            ]
+        },
+        {
+            "name": "Journals & Publications",
+            "subsections": [
+                {
+                    "name": "Anthropology",
+                    "items": [
+                        {
+                            "name": "American Ethnologist",
+                            "url": "https://americanethnologist.org",
+                            "desc": "Quarterly of the American Ethnological Society, pairing ethnographic specificity with theoretical argument.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Cultural Anthropology",
+                            "url": "https://journal.culanth.org",
+                            "desc": "Journal of the Society for Cultural Anthropology, open access since 2014, including work on ethnographic form and research design.",
+                            "tags": []
+                        },
+                        {
+                            "name": "American Anthropologist",
+                            "url": "https://anthrosource.onlinelibrary.wiley.com/journal/15481433",
+                            "desc": "Flagship journal of the American Anthropological Association, spanning the subfields with commentaries and reviews.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Current Anthropology",
+                            "url": "https://www.journals.uchicago.edu/toc/ca/current",
+                            "desc": "Broad-based journal sponsored by the Wenner-Gren Foundation, known for its commissioned comment-and-reply format.",
+                            "tags": []
+                        },
+                        {
+                            "name": "HAU: Journal of Ethnographic Theory",
+                            "url": "https://www.journals.uchicago.edu/toc/hau/current",
+                            "desc": "Journal arguing for ethnography as the primary source of anthropological concepts rather than their testing ground.",
+                            "tags": [],
+                            "footnote": "Fully open access from 2011 to 2017 and subscription-based since 2018, with five articles per issue permanently open; the 2018 transition, and the disclosures that accompanied it, became a reference case in the open-access debate in anthropology."
+                        },
+                        {
+                            "name": "Social Anthropology",
+                            "url": "https://www.berghahnjournals.com/view/journals/saas",
+                            "desc": "Journal of the European Association of Social Anthropologists, published open access through Berghahn Open Anthro.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Annual Review of Anthropology",
+                            "url": "https://www.annualreviews.org/content/journals/anthro",
+                            "desc": "Commissioned review essays across the subfields, the efficient way into an unfamiliar literature.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Visual Anthropology Review",
+                            "url": "https://anthrosource.onlinelibrary.wiley.com/journal/15487458",
+                            "desc": "Journal of the Society for Visual Anthropology on visual culture and visual methods.",
+                            "tags": [],
+                            "footnote": "Scheduled to cease publication at the end of 2027, after which the Society for Visual Anthropology moves to the collaborative journal Anthropological Praxis."
+                        }
+                    ]
+                },
+                {
+                    "name": "Sociology & Interdisciplinary",
+                    "items": [
+                        {
+                            "name": "Ethnography",
+                            "url": "https://journals.sagepub.com/home/eth",
+                            "desc": "Interdisciplinary journal of ethnographic study bridging sociology and anthropology, with a standing section on the craft itself.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Journal of Contemporary Ethnography",
+                            "url": "https://journals.sagepub.com/home/jce",
+                            "desc": "Sociology-leaning forum for ethnographic studies of behavior in natural settings.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Field Methods",
+                            "url": "https://journals.sagepub.com/home/fmx",
+                            "desc": "Journal devoted to empirical tests of methods for collecting, analyzing, and presenting data on human thought and behavior.",
+                            "tags": [],
+                            "footnote": "Successor to Cultural Anthropology Methods, founded and long edited by H. Russell Bernard; the place where fieldwork techniques are evaluated rather than merely advocated."
+                        },
+                        {
+                            "name": "Qualitative Research",
+                            "url": "https://journals.sagepub.com/home/qrj",
+                            "desc": "Cross-disciplinary journal on the development and critique of qualitative methods.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Cross-Cultural Research",
+                            "url": "https://journals.sagepub.com/home/ccr",
+                            "desc": "Quarterly for comparative and cross-cultural studies across the human sciences, with sustained attention to comparative method.",
+                            "tags": []
+                        },
+                        {
+                            "name": "EPIC Proceedings",
+                            "url": "https://anthrosource.onlinelibrary.wiley.com/journal/15598918",
+                            "desc": "Peer-reviewed proceedings of the Ethnographic Praxis in Industry Conference, 2005 to present.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Open-Access Publishers",
+                    "items": [
+                        {
+                            "name": "HAU Books",
+                            "url": "https://haubooks.org/",
+                            "desc": "Publisher of classic and contemporary ethnographic theory, with open-access editions alongside print distribution.",
+                            "tags": [],
+                            "footnote": "Has issued more anthropology in translation than any other publisher in the field, which matters for a discipline whose canon is otherwise filtered by what was written in English."
+                        },
+                        {
+                            "name": "Mattering Press",
+                            "url": "https://matteringpress.org",
+                            "desc": "Scholar-led open-access press publishing ethnographic monographs in and around science and technology studies.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Berghahn Open Anthro",
+                            "url": "https://www.berghahnjournals.com/page/berghahn-open-anthro",
+                            "desc": "Subscribe-to-open collection flipping a set of anthropology journals to open access through library pledges.",
+                            "tags": []
+                        },
+                        {
+                            "name": "HAU Books on Open Research Library",
+                            "url": "https://openresearchlibrary.org/module/hau-books",
+                            "desc": "Full-text open-access editions of the HAU Books catalog.",
+                            "tags": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Research Organizations & Institutes",
+            "items": [
+                {
+                    "name": "American Anthropological Association",
+                    "url": "https://americananthro.org",
+                    "desc": "Founded 1902 and the largest scholarly association in the discipline, organized into topical sections that run most of its journals.",
+                    "tags": []
+                },
+                {
+                    "name": "American Ethnological Society",
+                    "url": "https://americanethnologist.org/about/",
+                    "desc": "Oldest professional anthropological society in the United States, publisher of American Ethnologist.",
+                    "tags": []
+                },
+                {
+                    "name": "Society for Cultural Anthropology",
+                    "url": "https://culanth.org",
+                    "desc": "AAA section publishing Cultural Anthropology and running an active program of open-access editorial experiments.",
+                    "tags": []
+                },
+                {
+                    "name": "European Association of Social Anthropologists",
+                    "url": "https://www.easaonline.org",
+                    "desc": "Association for social anthropologists working in Europe, running a biennial conference and publishing Social Anthropology.",
+                    "tags": []
+                },
+                {
+                    "name": "Royal Anthropological Institute",
+                    "url": "https://therai.org.uk",
+                    "desc": "The longest-established scholarly anthropological association, holding major library, film, and manuscript collections.",
+                    "tags": []
+                },
+                {
+                    "name": "Society for Applied Anthropology",
+                    "url": "https://www.sfaa.net",
+                    "desc": "Founded 1941 for the application of anthropology to contemporary problems; publishes Human Organization and Practicing Anthropology.",
+                    "tags": []
+                },
+                {
+                    "name": "Human Relations Area Files",
+                    "url": "https://hraf.yale.edu",
+                    "desc": "Yale-based research agency that has been indexing and coding the ethnographic record for comparative use since 1949.",
+                    "tags": []
+                },
+                {
+                    "name": "Max Planck Institute for Social Anthropology",
+                    "url": "https://www.eth.mpg.de",
+                    "desc": "Halle-based institute running long-term comparative ethnographic research programmes.",
+                    "tags": []
+                },
+                {
+                    "name": "Wenner-Gren Foundation",
+                    "url": "https://wennergren.org",
+                    "desc": "The field's principal dedicated funder of anthropological fieldwork, including dissertation and post-PhD field grants.",
+                    "tags": []
+                },
+                {
+                    "name": "World Council of Anthropological Associations",
+                    "url": "https://waunet.org/wcaa/",
+                    "desc": "Network of national and regional anthropological associations, useful for locating bodies outside the Anglophone world.",
+                    "tags": []
+                },
+                {
+                    "name": "IUAES",
+                    "url": "https://www.iuaes.org",
+                    "desc": "International Union of Anthropological and Ethnological Sciences, the discipline's global umbrella union and congress organizer.",
+                    "tags": []
+                }
+            ]
+        },
+        {
+            "name": "Applied & Industry Ethnography",
+            "items": [
+                {
+                    "name": "EPIC",
+                    "url": "https://www.epicpeople.org",
+                    "desc": "Community and annual conference for ethnographic practice in industry, organizations, and communities.",
+                    "tags": [],
+                    "footnote": "The clearest public record of what ethnography looks like when the deliverable is a decision rather than a monograph; the proceedings are peer-reviewed and openly browsable by year."
+                },
+                {
+                    "name": "Ethnography Atelier",
+                    "url": "https://www.ethnographyatelier.org",
+                    "desc": "Community of practice for qualitative and ethnographic researchers in management and organization studies, with reading lists and workshops.",
+                    "tags": []
+                },
+                {
+                    "name": "Anthropology Careers & Employment",
+                    "url": "https://careercenter.americananthro.org/",
+                    "desc": "The AAA's job board, the main listing venue for applied and academic ethnographic positions.",
+                    "tags": []
+                }
+            ]
+        },
+        {
+            "name": "Ethics & Research Governance",
+            "items": [
+                {
+                    "name": "AAA Principles of Professional Responsibility",
+                    "url": "https://ethics.americananthro.org",
+                    "desc": "The discipline's ethics statement, structured as seven principles from do no harm through to preserving records and maintaining professional relationships.",
+                    "tags": [],
+                    "footnote": "Deliberately framed as guidance rather than an enforceable code: the AAA does not adjudicate claims of unethical conduct, so the statement functions as a shared vocabulary for review boards and collaborators rather than as a disciplinary mechanism."
+                },
+                {
+                    "name": "ASA Ethical Guidelines",
+                    "url": "https://www.theasa.org/ethics/guidelines.shtml",
+                    "desc": "Association of Social Anthropologists guidelines on obligations to participants, sponsors, host governments, and the wider society.",
+                    "tags": []
+                },
+                {
+                    "name": "CARE Principles for Indigenous Data Governance",
+                    "url": "https://www.gida-global.org/whoweare",
+                    "desc": "GIDA's four principles \u2014 collective benefit, authority to control, responsibility, ethics \u2014 for data concerning Indigenous peoples, lands, and knowledge.",
+                    "tags": [],
+                    "footnote": "Formally stated in [Carroll et al. 2020 (Data Science Journal)](https://doi.org/10.5334/dsj-2020-043). CARE is a complement to FAIR rather than a substitute: it conditions access and reuse on community authority, which is the governance question that archived ethnographic material raises most sharply."
+                },
+                {
+                    "name": "QDR guidance on sharing qualitative data",
+                    "url": "https://qdr.syr.edu/guidance",
+                    "desc": "Practical guidance on consent language, de-identification, and access tiers for depositing qualitative and ethnographic material.",
+                    "tags": []
+                }
+            ]
+        },
+        {
+            "name": "Educational Resources",
+            "subsections": [
+                {
+                    "name": "Open Textbooks & Encyclopedias",
+                    "items": [
+                        {
+                            "name": "Perspectives: An Open Invitation to Cultural Anthropology",
+                            "url": "https://perspectives.americananthro.org/",
+                            "desc": "Peer-reviewed open-access introductory textbook, each chapter written by a different practising anthropologist.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Open Encyclopedia of Anthropology",
+                            "url": "https://www.anthroencyclopedia.com",
+                            "desc": "Peer-reviewed open encyclopedia of anthropological concepts, successor to the Cambridge Encyclopedia of Anthropology.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Discover Anthropology",
+                            "url": "https://discoveranthropology.org.uk",
+                            "desc": "The RAI's public and school-level introduction to anthropology, with open teaching materials.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Teaching Anthropology",
+                            "url": "https://teachinganthropology.org",
+                            "desc": "RAI journal and resource hub on anthropological pedagogy, including how to teach ethnographic methods.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Courses & Training",
+                    "items": [
+                        {
+                            "name": "CAQDAS Networking Project",
+                            "url": "https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis",
+                            "desc": "University of Surrey centre providing vendor-independent training and comparison of qualitative analysis software.",
+                            "tags": [],
+                            "footnote": "The usual neutral reference point in a market where most software comparisons are published by competing vendors."
+                        },
+                        {
+                            "name": "UK Data Service qualitative data learning hub",
+                            "url": "https://ukdataservice.ac.uk/learning-hub/qualitative-data/",
+                            "desc": "Training materials on managing, documenting, archiving, and reusing qualitative data.",
+                            "tags": []
+                        },
+                        {
+                            "name": "HRAF teaching resources",
+                            "url": "https://hraf.yale.edu/resources/teaching-online/",
+                            "desc": "Course modules, exercises, and syllabi for teaching with ethnographic and cross-cultural databases.",
+                            "tags": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Blogs & Magazines",
+                    "items": [
+                        {
+                            "name": "anthro{dendum}",
+                            "url": "https://anthrodendum.org",
+                            "desc": "Long-running group blog on doing sociocultural anthropology in public, continuing the Savage Minds archive.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Allegra Lab",
+                            "url": "https://allegralaboratory.net",
+                            "desc": "Collective publication platform for anthropology aimed at the space between journal articles and public debate.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Somatosphere",
+                            "url": "https://somatosphere.com",
+                            "desc": "Forum for medical anthropology, STS, and the social study of health and medicine.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Platypus",
+                            "url": "https://blog.castac.org",
+                            "desc": "Blog of the Committee on the Anthropology of Science, Technology, and Computing, publishing short essays on technoscientific fieldwork.",
+                            "tags": []
+                        },
+                        {
+                            "name": "SAPIENS",
+                            "url": "https://www.sapiens.org",
+                            "desc": "Wenner-Gren's editorially independent magazine of anthropology for a general readership.",
+                            "tags": []
+                        },
+                        {
+                            "name": "Living Anthropologically",
+                            "url": "https://www.livinganthropologically.com",
+                            "desc": "Teaching-oriented site tracking the anthropology blogosphere and course-ready readings.",
+                            "tags": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "name": "Carol R. Ember",
+            "url": "https://hraf.yale.edu/about/staff/carol-r-ember/",
+            "note": "Human Relations Area Files, Yale University. President of HRAF and editor of Cross-Cultural Research; works on comparative analysis of marriage, kinship, warfare, and cultural responses to environmental hazards."
+        },
+        {
+            "name": "H. Russell Bernard",
+            "url": "https://hrussellbernard.com/",
+            "note": "Arizona State University / University of Florida (Emeritus). Founding editor of Field Methods and author of the standard anthropological methods textbook; developed the network scale-up method."
+        },
+        {
+            "name": "Sarah Pink",
+            "url": "https://research.monash.edu/en/persons/sarah-pink",
+            "note": "Monash University. Leading figure in sensory and digital ethnography; co-author of Digital Ethnography: Principles and Practice."
+        },
+        {
+            "name": "Christine Hine",
+            "url": "https://www.surrey.ac.uk/people/christine-hine",
+            "note": "University of Surrey. Originated virtual ethnography and wrote Ethnography for the Internet, which reframed online fieldwork as embedded in everyday life."
+        },
+        {
+            "name": "Robert V. Kozinets",
+            "url": "https://www.marshall.usc.edu/personnel/robert-kozinets",
+            "note": "University of Southern California. Coined netnography and wrote its successive methodological guides for social media research."
+        },
+        {
+            "name": "Daniel Miller",
+            "url": "https://www.ucl.ac.uk/social-historical-sciences/anthropology/people/academic-and-teaching-staff/daniel-miller",
+            "note": "University College London. Directs UCL's Centre for Digital Anthropology; led the Why We Post and ASSA comparative smartphone ethnographies, published open access."
+        },
+        {
+            "name": "Tim Ingold",
+            "url": "https://www.abdn.ac.uk/people/tim.ingold",
+            "note": "University of Aberdeen (Emeritus). Ecological and phenomenological approaches to dwelling, skill, and lines; coined the notion of the taskscape."
+        },
+        {
+            "name": "Anna Lowenhaupt Tsing",
+            "url": "https://anthro.ucsc.edu/faculty/index.php?uid=atsing",
+            "note": "University of California, Santa Cruz. Multispecies and supply-chain ethnography; author of The Mushroom at the End of the World and co-curator of Feral Atlas."
+        },
+        {
+            "name": "Lo\u00efc Wacquant",
+            "url": "https://sociology.berkeley.edu/faculty/loic-wacquant",
+            "note": "University of California, Berkeley. Carnal ethnography of urban marginality and the body, developed through long-term apprenticeship fieldwork."
+        },
+        {
+            "name": "Gabriella Coleman",
+            "url": "https://gabriellacoleman.org",
+            "note": "Harvard University. Ethnographer of free software developers and hacker politics; author of Coding Freedom and Hacker, Hoaxer, Whistleblower, Spy."
+        },
+        {
+            "name": "Nick Seaver",
+            "url": "https://nickseaver.net",
+            "note": "Tufts University. Ethnography of algorithmic systems and their developers; author of Computing Taste and of widely used arguments for scavenging fieldwork methods."
+        },
+        {
+            "name": "Genevieve Bell",
+            "url": "https://cybernetics.anu.edu.au/people/genevieve-bell/",
+            "note": "Australian National University. Built industrial ethnographic research practice at Intel before founding the ANU School of Cybernetics."
+        },
+        {
+            "name": "danah boyd",
+            "url": "https://www.danah.org",
+            "note": "Microsoft Research / Georgetown University. Ethnographer of networked teenage sociality and of data infrastructures, including the US census."
+        },
+        {
+            "name": "Lucien Castaing-Taylor",
+            "url": "https://sel.fas.harvard.edu/people",
+            "note": "Harvard University. Founded the Sensory Ethnography Lab and directed Sweetgrass and Leviathan, central works of contemporary nonfiction ethnographic cinema."
+        }
+    ],
+    "related": [
+        {
+            "name": "Awesome Cliodynamics",
+            "url": "https://github.com/O957/awesome-cliodynamics",
+            "desc": "Quantitative comparative history, including the Seshat databank built on the same comparative logic."
+        },
+        {
+            "name": "Awesome Paleontology",
+            "url": "https://github.com/O957/awesome-paleontology",
+            "desc": "A sibling list where the primary record is also a corpus of field observations and their archives."
+        },
+        {
+            "name": "Awesome Computational Social Science",
+            "url": "https://github.com/gesiscss/awesome-computational-social-science",
+            "desc": "Computational methods and data sources for the social sciences."
+        },
+        {
+            "name": "Awesome Digital Humanities",
+            "url": "https://github.com/dh-tech/awesome-digital-humanities",
+            "desc": "Software for humanities scholars working with text and qualitative material at scale."
+        },
+        {
+            "name": "Awesome Network Analysis",
+            "url": "https://github.com/briatte/awesome-network-analysis",
+            "desc": "Network analysis resources, relevant to kinship and social network fieldwork."
+        }
+    ]
+}

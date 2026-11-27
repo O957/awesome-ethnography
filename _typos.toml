@@ -1,6 +1,8 @@
 
 [default.extend-words]
 # words that should not be corrected
+# phonetics term: a resonance of the vocal tract, tracked in Praat
+formant = "formant"
 
 
 [files]
