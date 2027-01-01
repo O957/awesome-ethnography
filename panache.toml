@@ -1,29 +1,11 @@
-flavor         = "quarto"
-extend-exclude = ["_site/**", "_freeze/**", "renv/**"]
+flavor = "gfm"
 
 [format]
-wrap                 = "preserve"
-line-width           = 79
-line-ending          = "auto"
-math-delimiter-style = "dollars"
+wrap = "preserve"
 
-[flavor-overrides]
-"README.md" = "gfm"
-
-[extensions]
-executable-code = true
-
-[formatters]
-python = "ruff"
-r      = "air"
-yaml   = "yamlfmt"
-
-[linters]
-python = "ruff"
-r      = "jarl"
-
+# panache does not resolve GitHub-style anchors for headings containing "&"
+# (e.g. "#software--tools"), so this rule gives false positives here
 [lint.rules]
-missing-chunk-labels      = false
-undefined-reference-label = false
-undefined-anchor          = false
-unknown-emoji-alias       = false
+undefined-anchor = false
+# panache does not know GitHub-only emoji such as ":octocat:"
+unknown-emoji-alias = false
