@@ -62,6 +62,14 @@ A curated[^curation_details] list of awesome resources on ethnography[^definitio
 - :octocat: [D-PLACE data repository](https://github.com/D-PLACE/dplace-data) - Versioned CLDF releases of every D-PLACE dataset, suitable for scripted reanalysis.
 - [The Natural History of Song](https://www.naturalhistoryofsong.org) - Discography and ethnography corpus coding song behavior across societies, assembled from HRAF materials and field recordings.
 
+### Cross-Cultural Study Data
+
+- :octocat: [Kites](https://github.com/WilliamVBuckner/Kites) - Cross-cultural dataset and phylogenetic analysis of kite flying, coded from eHRAF paragraphs and historical surveys (Tylor 1880 to Laufer 1928).
+- :octocat: [Stilts](https://github.com/WilliamVBuckner/Stilts) - Cross-cultural records of stilt use with a language tree and Bayesian phylogenetic analysis.
+- :octocat: [Abortion in Foragers](https://github.com/WilliamVBuckner/Abortion-in-Foragers) - Society-level coding of abortion practice and knowledge, analyzed against Standard Cross-Cultural Sample variables with phylogenetic models.
+- :octocat: [Peer Cultures](https://github.com/WilliamVBuckner/Peer-Cultures) - Cross-cultural data and Bayesian models of children's peer cultures, using a published phylogenetic supertree.
+- :octocat: [Magic Dolls](https://github.com/WilliamVBuckner/Magic-Dolls-) - Cross-cultural dataset of magical doll use coded from eHRAF descriptions, with phylogenetic and spatial controls.
+
 ### Linguistic & Cultural Reference Catalogs
 
 - [Glottolog](https://glottolog.org)[^ethnography-glottolog] - Reference catalog of the world's languages, families, and dialects, providing the stable identifiers that link cross-cultural datasets to each other.
@@ -122,6 +130,10 @@ A curated[^curation_details] list of awesome resources on ethnography[^definitio
 - [REFI-QDA](https://www.qdasoftware.org)[^ethnography-refi-qda] - Open exchange standard letting coded projects and codebooks move between NVivo, ATLAS.ti, MAXQDA, Dedoose, and QualCoder.
 - [Cross-Linguistic Data Formats](https://cldf.clld.org) - Specification for publishing comparative linguistic and cultural datasets as documented, machine-readable tables.
 - :octocat: [CLDF tooling](https://github.com/cldf/cldf) - Reference implementation and validators for the CLDF specification.
+
+### Cross-Cultural Analysis Tools
+
+- :octocat: [ehraflink](https://github.com/WilliamVBuckner/ehraflink) - R package linking eHRAF World Cultures collections to Glottolog codes, coordinates, D-PLACE societies, and language trees pruned to a study sample.
 
 ## Methods
 
@@ -225,6 +237,7 @@ A curated[^curation_details] list of awesome resources on ethnography[^definitio
 - [Gabriella Coleman](https://github.com/gabriellacoleman) - Harvard University. Ethnographer of free software developers and hacker politics; author of Coding Freedom and Hacker, Hoaxer, Whistleblower, Spy.
 - [Nick Seaver](https://github.com/nseaver) - Tufts University. Ethnography of algorithmic systems and their developers; author of Computing Taste and of widely used arguments for scavenging fieldwork methods.
 - [danah boyd](https://github.com/zephoria) - Microsoft Research / Georgetown University. Ethnographer of networked teenage sociality and of data infrastructures, including the US census.
+- [Will Buckner](https://github.com/WilliamVBuckner) - University College London. Builds open cross-cultural datasets and tools for eHRAF and D-PLACE research.
 
 ## Related Awesome Lists
 
@@ -239,6 +252,8 @@ A curated[^curation_details] list of awesome resources on ethnography[^definitio
 ## Contributing
 
 Notice anything missing that would be a good fit? If interested in contributing, please see the [contributing file](./CONTRIBUTING.md) for further direction.
+
+If you find this list useful, please consider starring the repository.
 
 ## Code of Conduct
 
